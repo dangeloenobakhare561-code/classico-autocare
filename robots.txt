@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://classico-autocare.onrender.com/sitemap.xml
